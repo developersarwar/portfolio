@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sarwar Shajib · WordPress Developer & Automation Expert</title>
+<meta name="description" content="WordPress development, Google Sheets & Excel automation, and ready-to-buy automation tools with setup.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070d12;--s:#0f1820;--s2:#142029;--br:#223340;--tx:#eaf3f6;--mu:#8ea6b1;--a:#2dd4bf;--b:#6366f1;--c:#f59e0b;--g:linear-gradient(120deg,#2dd4bf,#6366f1)}
+@media(prefers-color-scheme:light){:root{--bg:#f4f8fa;--s:#fff;--s2:#eef4f6;--br:#d8e4e9;--tx:#0d1b22;--mu:#566e79;--a:#0d9488;--b:#4f46e5}}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font:16px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:-20% -10% auto;height:70vh;background:radial-gradient(40% 50% at 25% 30%,#2dd4bf30,transparent),radial-gradient(40% 50% at 75% 20%,#6366f135,transparent);pointer-events:none;z-index:0}
+a{color:inherit}header,main,footer{position:relative;z-index:1}
+header{position:sticky;top:0;z-index:9;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 70%,transparent);border-bottom:1px solid var(--br)}
+nav{max-width:1180px;margin:auto;padding:12px 22px;display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:19px;margin-right:auto;text-decoration:none}.logo i{font-style:normal;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav a.l{padding:7px 13px;border-radius:99px;color:var(--mu);text-decoration:none;font-size:14.5px;font-weight:600}nav a.l.on,nav a.l:hover{color:var(--tx);background:var(--s2)}
+nav a.cta{background:var(--g);color:#04141a;font-weight:800;padding:8px 16px;border-radius:99px;text-decoration:none;font-size:14.5px;margin-left:6px}
+main{max-width:1180px;margin:auto;padding:34px 22px 70px}.pg{display:none;animation:f .5s}.pg.on{display:block}@keyframes f{from{opacity:0;transform:translateY(12px)}}
+h1{font-size:clamp(34px,6.4vw,68px);line-height:1.05;letter-spacing:-.03em;font-weight:800}h2{font-size:clamp(24px,3.4vw,36px);letter-spacing:-.02em;margin:64px 0 8px}
+.gt{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}.sub{color:var(--mu);max-width:640px;font-size:18px;margin:16px 0 0}.eye{color:var(--a);font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
+.hero{padding:54px 0 20px}.btn{display:inline-block;padding:13px 24px;border-radius:99px;font-weight:800;text-decoration:none;margin:22px 10px 0 0;border:0;cursor:pointer;font:inherit;font-weight:800;transition:.25s}
+.p{background:var(--g);color:#04141a;box-shadow:0 8px 30px #2dd4bf40}.p:hover{transform:translateY(-3px)}.o{border:1.5px solid var(--br);color:var(--tx);background:transparent}.o:hover{border-color:var(--a)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));margin-top:26px}
+.card{background:linear-gradient(160deg,var(--s),var(--s2));border:1px solid var(--br);border-radius:20px;padding:24px;transition:.3s;display:flex;flex-direction:column}.card:hover{transform:translateY(-5px);border-color:var(--a)}
+.card h3{font-size:18px;margin-bottom:6px}.card p{color:var(--mu);font-size:14.5px;flex:1}
+.ico{width:44px;height:44px;border-radius:13px;background:var(--g);display:grid;place-items:center;font-size:21px;margin-bottom:14px}
+.bento{display:grid;gap:16px;grid-template-columns:repeat(4,1fr);margin-top:34px}.bento .card:first-child{grid-column:span 2;grid-row:span 2;justify-content:flex-end;min-height:300px}
+@media(max-width:800px){.bento{grid-template-columns:1fr 1fr}}@media(max-width:520px){.bento{grid-template-columns:1fr}.bento .card:first-child{grid-column:auto}}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:40px;border:1px solid var(--br);border-radius:20px;padding:22px;background:var(--s)}.stats b{display:block;font-size:30px;font-weight:800}.stats span{color:var(--mu);font-size:13.5px}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:99px;background:#2dd4bf1f;color:var(--a);margin:0 5px 8px 0}.tag.x{background:#22c55e22;color:#22c55e}.tag.w{background:#6366f124;color:#818cf8}.tag.d{background:#f59e0b22;color:var(--c)}
+ul.ck{list-style:none;padding:0;margin:10px 0}ul.ck li{padding:3px 0 3px 24px;position:relative;font-size:14.5px;color:var(--mu)}ul.ck li:before{content:"✓";position:absolute;left:0;color:var(--a);font-weight:800}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:14px;gap:10px}.price{font-size:22px;font-weight:800}.price small{font-size:12px;color:var(--mu);font-weight:600}
+.buy{padding:9px 16px;border-radius:99px;background:var(--g);color:#04141a;font-weight:800;text-decoration:none;font-size:14px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:26px;align-items:center}.chip{padding:8px 16px;border-radius:99px;border:1px solid var(--br);background:var(--s);color:var(--mu);cursor:pointer;font:inherit;font-size:14px;font-weight:700}.chip.on{background:var(--g);color:#04141a;border-color:transparent}
+#q{flex:1;min-width:200px;padding:10px 18px;border-radius:99px;border:1px solid var(--br);background:var(--s);color:var(--tx);font:inherit}
+.steps{counter-reset:n}.steps .card:before{counter-increment:n;content:"0" counter(n);font-size:34px;font-weight:800;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.band{margin-top:64px;padding:44px 28px;border-radius:26px;text-align:center;background:linear-gradient(130deg,#2dd4bf22,#6366f133);border:1px solid var(--br)}.band h2{margin:0 0 8px}
+footer{border-top:1px solid var(--br);padding:26px;text-align:center;color:var(--mu);font-size:14px}
+</style></head><body>
+<header><nav><a class="logo" href="#home">Sarwar<i>.dev</i></a>
+<a class="l" href="#home">Home</a><a class="l" href="#wordpress">WordPress</a><a class="l" href="#automation">Automation</a><a class="l" href="#shop">Shop</a><a class="l" href="#about">About</a><a class="cta" href="#contact">Hire me</a></nav></header>
+<main>
+
+<section class="pg" id="home">
+<div class="hero"><div class="eye">WordPress · Google Sheets · Excel · Automation</div>
+<h1>I build websites that sell and <span class="gt">automation that works while you don't.</span></h1>
+<p class="sub">Certified WordPress developer and Google Sheets &amp; Excel automation expert. Custom-built for your requirements, or grab a ready-made tool with setup included.</p>
+<a class="btn p" href="#shop">Browse ready tools</a><a class="btn o" href="#contact">Start a custom project</a></div>
+<div class="bento">
+<a class="card" href="#wordpress" style="text-decoration:none"><div class="ico">🌐</div><h3 style="font-size:26px">WordPress & WooCommerce</h3><p>Business sites, stores and booking platforms, designed to convert and built to last.</p></a>
+<a class="card" href="#automation" style="text-decoration:none"><div class="ico">⚙️</div><h3>Automation</h3><p>Built on your requirements, any size.</p></a>
+<a class="card" href="#shop" style="text-decoration:none"><div class="ico">🛒</div><h3>Ready-made Shop</h3><p>Buy a tool. I set it up for you.</p></a>
+<div class="card"><div class="ico">📊</div><h3>Sheets & Excel</h3><p>Apps Script, formulas, macros, dashboards.</p></div>
+<div class="card"><div class="ico">🛡️</div><h3>Care & Security</h3><p>Backups, speed, malware checks.</p></div></div>
+<div class="stats"><div><b>6+</b><span>years with WordPress</span></div><div><b>10+</b><span>live client sites</span></div><div><b>40+</b><span>workflows automated</span></div><div><b>5★</b><span>Fiverr rated</span></div></div>
+<h2>Featured ready tools</h2><div class="grid" id="feat"></div>
+<div class="band"><h2>Got a repetitive task or a new website idea?</h2><p class="sub" style="margin:auto">Tell me the requirement. Hourly at $25/hr or fixed contract by quotation, with lifetime support* on what I deliver.</p><a class="btn p" id="w0" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+</section>
+
+<section class="pg" id="wordpress">
+<div class="eye">WordPress Development</div><h1>Websites that <span class="gt">earn their keep.</span></h1>
+<p class="sub">Designed, built or maintained for real organizations in healthcare, education, travel and e-commerce.</p>
+<div class="grid" id="svc"></div><h2>Selected work</h2><div class="grid" id="wp"></div>
+<a class="btn p" href="#contact">Order a website</a><a class="btn o" href="https://www.fiverr.com/sarwarshajib" target="_blank" rel="noopener">Fiverr profile ↗</a>
+</section>
+
+<section class="pg" id="automation">
+<div class="eye">Automation Projects</div><h1>Built on <span class="gt">your requirements.</span></h1>
+<p class="sub">From a single form-to-email workflow to a full department system. If a human repeats it, I can automate it.</p>
+<div class="grid">
+<div class="card"><div class="ico">📗</div><h3>Google Sheets & Apps Script</h3><p>Forms pipelines, mail merge, auto-generated documents, approval flows, Drive automation, dashboards and custom menus.</p></div>
+<div class="card"><div class="ico">📘</div><h3>Excel Automation</h3><p>Advanced formulas, macros, report builders, data cleaning, consolidated dashboards and one-click reporting.</p></div>
+<div class="card"><div class="ico">📄</div><h3>Documents & PDFs</h3><p>Bulk letters, certificates, reports, PDF data extraction, renaming and organizing at scale.</p></div>
+<div class="card"><div class="ico">🔗</div><h3>Web & Portal Tasks</h3><p>Batch downloads, data entry, status tracking and repetitive portal work done automatically.</p></div>
+<div class="card"><div class="ico">✉️</div><h3>Email & Notifications</h3><p>Validation, error alerts, CC rules, scheduled sends and status updates without manual follow-up.</p></div>
+<div class="card"><div class="ico">🧩</div><h3>Complete Systems</h3><p>Booking, requisition, leave, grading and workflow systems that connect forms, sheets, mail and files.</p></div></div>
+<h2>How a custom project runs</h2>
+<div class="grid steps"><div class="card"><h3>Requirement</h3><p>You describe the task. I ask only what matters.</p></div><div class="card"><h3>Scope & quote</h3><p>Fixed price, timeline and deliverables.</p></div><div class="card"><h3>Build & test</h3><p>Working version with your real data.</p></div><div class="card"><h3>Setup & handover</h3><p>Installed, documented and supported.</p></div></div>
+<div class="band"><h2>Want it ready today?</h2><p class="sub" style="margin:auto">Browse tools I have already built, tested and packaged with setup.</p><a class="btn p" href="#shop">Open the shop</a><a class="btn o" href="#contact">Describe my requirement</a></div>
+</section>
+
+<section class="pg" id="shop">
+<div class="eye">Ready-made Shop</div><h1>Tools <span class="gt">ready to install.</span></h1>
+<p class="sub">Every tool is tested and packaged. Pick one and I set it up for you, with a guide and support after delivery.</p>
+<div class="bar"><input id="q" placeholder="Search tools…" aria-label="Search"><span id="chips"></span></div>
+<div class="grid" id="prod"></div>
+<div class="band"><h2>Can't find the exact one?</h2><p class="sub" style="margin:auto">I customize any tool, or build a new one for you.</p><a class="btn p" href="#contact">Request a custom build</a></div>
+</section>
+
+<section class="pg" id="about">
+<div class="eye">About</div><h1>Hi, I'm <span class="gt">Sarwar.</span></h1>
+<p class="sub">Certified WordPress developer and Google Sheets &amp; Excel automation specialist from Dhaka. I have built websites since 2020 and I run real administrative workflows daily, so my tools solve problems I actually face.</p>
+<div class="grid"><div class="card"><h3>Background</h3><ul class="ck"><li>B.Sc. CSE, Daffodil International University</li><li>Certified Responsive Web Designer</li><li>Fiverr seller since 2020</li><li>Business analysis exposure on large digital projects</li></ul></div>
+<div class="card"><h3>Toolbox</h3><ul class="ck"><li>WordPress, WooCommerce, Elementor</li><li>PHP, JavaScript, HTML, CSS</li><li>Google Sheets, Apps Script, Forms</li><li>Excel formulas, macros, dashboards</li><li>Security: WPScan, backups, hardening</li></ul></div></div>
+<a class="btn p" href="https://www.linkedin.com/in/sarwarshajib/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn o" href="https://www.fiverr.com/sarwarshajib" target="_blank" rel="noopener">Fiverr ↗</a>
+</section>
+
+<section class="pg" id="contact">
+<div class="eye">Contact</div><h1>Let's build <span class="gt">something useful.</span></h1><p class="sub">Choose a topic. WhatsApp opens with the message ready.</p>
+<h2 style="margin-top:40px">Ways to work with me</h2>
+<div class="grid"><div class="card"><div class="ico">⏱️</div><h3>Hourly</h3><div class="price">$25 <small>per hour</small></div><p>Best for fixes, updates, support and ongoing tasks. Pay only for the time used.</p></div>
+<div class="card"><div class="ico">📝</div><h3>Contract</h3><div class="price">By quotation</div><p>Fixed scope, fixed price. Best for new websites and full automation systems.</p></div>
+<div class="card"><div class="ico">🤝</div><h3>After-sales support</h3><div class="price">Lifetime<sup>*</sup></div><p>Help with whatever I deliver, long after handover.<br><small style="color:var(--mu)">* Conditions apply. Ask for the support terms.</small></p></div></div>
+<div class="grid"><div class="card"><div class="ico">🌐</div><h3>New website</h3><p>Business site, store or redesign.</p><a class="btn p" id="w1" target="_blank" rel="noopener" style="margin:0">WhatsApp</a></div>
+<div class="card"><div class="ico">⚙️</div><h3>Custom automation</h3><p>Sheets, Excel, documents, workflows.</p><a class="btn p" id="w2" target="_blank" rel="noopener" style="margin:0">WhatsApp</a></div>
+<div class="card"><div class="ico">✉️</div><h3>Email</h3><p>Prefer writing? Send the details.</p><a class="btn o" href="mailto:sarwar4045@diu.edu.bd?subject=Project%20inquiry" style="margin:0">Email me</a></div></div>
+</section>
+</main>
+<footer>© <span id="y"></span> Sarwar Shajib · Dhaka, Bangladesh · <a href="https://www.linkedin.com/in/sarwarshajib/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.fiverr.com/sarwarshajib" target="_blank" rel="noopener">Fiverr</a></footer>
+<script>
+/* EDIT HERE: phone, products and prices (price 0 = "Quote") */
+var PHONE="8801686575149";
+var CATS=["All","Google Sheets","Excel","Desktop Tool","WooCommerce"];
+var P=[
+["Classroom & Room Booking System","Google Sheets","Form with date/time validation, error emails, one-click processing and status tracking.",["Google Form + Sheet setup","Auto emails and CC merge","Admin one-click button"],49],
+["Bulk Letter Mail Merge","Google Sheets","Send personalized letters with each person's document link and CC rules.",["Template setup","Personal links per recipient","Sent-status log"],39],
+["Form Response & Grade-Sheet Manager","Google Sheets","Collect submissions, notify automatically and keep clean tracking data.",["Form + sheet pipeline","Email notifications","Status dashboard"],45],
+["Sheet Cleanup Toolkit","Google Sheets","Fill blanks, merge repeats, auto serials, formulas to values, import form questions.",["Custom menu in your sheet","One-click actions","Setup guide"],25],
+["Drive Folder → Sheet Indexer","Google Sheets","List PDFs with clickable links from any Drive folder into a sheet.",["Folder connect","Auto refresh","Searchable index"],20],
+["File Downloader & Renamer","Google Sheets","Download files from sheet links, rename from sheet data, save to Drive.",["Bulk handling","Rename rules","Error log"],29],
+["Exam Routine Table Builder","Excel","Turn raw schedules into clean semester-wise summary tables for mid or final exams.",["Excel template","Formula-driven","Tutorial sheet"],35],
+["Experience Letter Generator","Desktop Tool","Generate ready-to-sign letters in bulk from load files.",["Your letter template","Bulk output","Setup on your PC"],59],
+["Portal Batch Downloader","Desktop Tool","Reads IDs from Excel, downloads each record's PDF from a portal and marks it done.",["Excel-driven","Progress marking","Setup on your PC"],69],
+["PDF Renamer & Data Extractor","Desktop Tool","Scan PDFs, extract key values, rename cleanly and export a summary Excel.",["Folder in, Excel out","Clean naming","Setup on your PC"],49],
+["Multiple-Fail Detector & Summary","Desktop Tool","Analyze batches of PDFs and compile repeated-failure cases into one Excel report.",["Batch analysis","One summary report","Setup on your PC"],59],
+["Application Verifier & Checklist","Desktop Tool","Checks records against rules and prints which forms are required plus a checklist.",["Rule-based decisions","Printable checklist","Setup on your PC"],55],
+["Schedule Change Detector","Desktop Tool","Compare old vs new schedule files and see exactly who was added or removed.",["Course-wise report","Excel output","Setup on your PC"],45],
+["WooCommerce Delivery Manager","WooCommerce","Delivery management plugin for WooCommerce stores in Bangladesh.",["Plugin install","Configuration","Support"],0]];
+var S=[["Full website creation","Responsive business and booking sites with Elementor and SEO setup."],["WooCommerce stores","Products, checkout, payment gateways, custom user pages."],["Customization","Themes, plugins, custom PHP/CSS and live chat features."],["Care & security","Backups, migration, speed and malware checks."]];
+var W=[["UniRoute Healthcare","Diagnostic lab site with test booking and call-back request.","Healthcare","https://uniroutehealthcare.com.bd"],["Prescription Point","Test center site with booking, hotline and daily diagnostics.","Healthcare","https://www.prescriptionpoint.com.bd"],["UniRoute Travels","Hajj, Umrah and tour packages with visa guide.","Travel","https://www.uniroutetravels.com"],["CIID School","Admissions, events, alumni and portal links with ongoing security.","Education","https://ciid.edu.bd"],["Insight Institute of Learning","Programs, accreditation and application forms.","Education","https://insight-school.com"],["Jaduvai","Multi-category online store with search, wishlist and cart.","WooCommerce","https://jaduvai.com"],["Kormi","Local home appliance repair services marketplace.","WooCommerce","https://sarwarshajib.kormi.xyz"]];
+var $=function(i){return document.getElementById(i)},wa=function(t){return"https://wa.me/"+PHONE+"?text="+encodeURIComponent(t)};
+function card(p){return'<div class="card"><span class="tag '+(p[1]=="Excel"?"w":p[1]=="Desktop Tool"?"d":p[1]=="WooCommerce"?"x":"")+'">'+p[1]+'</span><h3>'+p[0]+'</h3><p>'+p[2]+'</p><ul class="ck">'+p[3].map(function(x){return"<li>"+x+"</li>"}).join("")+'</ul><div class="row"><div class="price">'+(p[4]?"$"+p[4]+" <small>with setup</small>":"<small>Price on request</small>")+'</div><a class="buy" target="_blank" rel="noopener" href="'+wa("Hi Sarwar, I want to buy: "+p[0]+" (with setup). Please share details.")+'">Get this</a></div></div>'}
+var cat="All";function shop(){var q=$("q").value.toLowerCase();$("prod").innerHTML=P.filter(function(p){return(cat=="All"||p[1]==cat)&&(p[0]+p[2]).toLowerCase().indexOf(q)>-1}).map(card).join("")||'<p class="sub">No tools match. <a href="#contact">Request a custom build</a>.</p>'}
+$("chips").innerHTML=CATS.map(function(c){return'<button class="chip'+(c=="All"?" on":"")+'">'+c+'</button>'}).join(" ");
+$("chips").onclick=function(e){if(e.target.className.indexOf("chip")<0)return;cat=e.target.textContent;[].forEach.call(document.querySelectorAll(".chip"),function(b){b.classList.toggle("on",b.textContent==cat)});shop()};
+$("q").oninput=shop;shop();
+$("feat").innerHTML=[P[0],P[8],P[6]].map(card).join("");
+$("svc").innerHTML=S.map(function(s){return'<div class="card"><h3>'+s[0]+'</h3><p>'+s[1]+'</p></div>'}).join("");
+$("wp").innerHTML=W.map(function(w){return'<div class="card"><span class="tag">'+w[2]+'</span><h3>'+w[0]+'</h3><p>'+w[1]+'</p><a href="'+w[3]+'" target="_blank" rel="noopener" style="color:var(--a);font-weight:700;text-decoration:none">Visit site ↗</a></div>'}).join("");
+$("w0").href=wa("Hi Sarwar, I have a project: ");$("w1").href=wa("Hi Sarwar, I want a new WordPress website. Details: ");$("w2").href=wa("Hi Sarwar, I want a custom automation. The task: ");
+$("y").textContent=new Date().getFullYear();
+var pg=["home","wordpress","automation","shop","about","contact"];
+function go(){var h=(location.hash||"#home").slice(1);if(pg.indexOf(h)<0)h="home";pg.forEach(function(p){$(p).classList.toggle("on",p==h)});[].forEach.call(document.querySelectorAll("nav a.l"),function(a){a.classList.toggle("on",a.getAttribute("href")=="#"+h)});scrollTo(0,0)}
+addEventListener("hashchange",go);go();
+</script></body></html>
