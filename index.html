@@ -43,6 +43,15 @@ footer{border-top:1px solid var(--br);padding:26px;text-align:center;color:var(-
 img{max-width:100%;height:auto}
 .btn{max-width:100%}
 @media(max-width:520px){.hero{padding-top:30px}.btn{display:block;text-align:center;margin-right:0}nav a.l{padding:6px 10px;font-size:13.5px}.row{flex-wrap:wrap}}
+.hero-pic{animation:pop .9s cubic-bezier(.2,.8,.2,1) both,float 6s ease-in-out .9s infinite;position:relative}
+.hero-pic:before{content:"";position:absolute;inset:-14px;border-radius:34px;background:var(--g);opacity:.25;filter:blur(22px);z-index:-1;animation:glow 4s ease-in-out infinite}
+.hero-pic img{transition:transform .5s}.hero-pic:hover img{transform:scale(1.05)}.hero-pic{overflow:visible}.hero-pic img{clip-path:inset(0 round 24px)}
+@keyframes pop{from{opacity:0;transform:scale(.85) translateY(24px)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes glow{0%,100%{opacity:.2}50%{opacity:.45}}
+@media(prefers-reduced-motion:reduce){.hero-pic,.hero-pic:before{animation:none}}
+.about-in{margin-bottom:10px}
+@media(max-width:820px){.hero-in{align-items:center;text-align:center}.hero-txt{width:100%}.sub{margin-left:auto;margin-right:auto}.hero-pic{margin:0 auto}}
 </style></head><body>
 <header><nav><a class="logo" href="#home">Sarwar<i>.dev</i></a>
 <a class="l" href="#home">Home</a><a class="l" href="#wordpress">WordPress</a><a class="l" href="#automation">Automation</a><a class="l" href="#shop">Shop</a><a class="l" href="#about">About</a><a class="cta" href="#contact">Hire me</a></nav></header>
@@ -96,8 +105,9 @@ img{max-width:100%;height:auto}
 </section>
 
 <section class="pg" id="about">
-<div class="eye">About</div><h1>Hi, I'm <span class="gt">Sarwar.</span></h1>
-<p class="sub">Certified WordPress developer and Google Sheets &amp; Excel automation specialist from Dhaka. I have built websites since 2020 and I run real administrative workflows daily, so my tools solve problems I actually face.</p>
+<div class="hero-in about-in"><div class="hero-txt"><div class="eye">About</div><h1>Hi, I'm <span class="gt">Sarwar.</span></h1>
+<p class="sub">Certified WordPress developer and Google Sheets &amp; Excel automation specialist from Dhaka. I have built websites since 2020 and I run real administrative workflows daily, so my tools solve problems I actually face.</p></div>
+<div class="hero-pic"><img src="sarwar.jpg" alt="Sarwar Shajib" width="400" height="400" loading="lazy" decoding="async" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='https://sarwarshajib.kormi.xyz/wp-content/uploads/2026/04/cropped-sarwar-shajib.jpg'}else{this.parentNode.style.display='none'}"></div></div>
 <div class="grid"><div class="card"><h3>Background</h3><ul class="ck"><li>B.Sc. CSE, Daffodil International University</li><li>Certified Responsive Web Designer</li><li>Fiverr seller since 2020</li><li>Business analysis exposure on large digital projects</li></ul></div>
 <div class="card"><h3>Toolbox</h3><ul class="ck"><li>WordPress, WooCommerce, Elementor</li><li>PHP, JavaScript, HTML, CSS</li><li>Google Sheets, Apps Script, Forms</li><li>Excel formulas, macros, dashboards</li><li>Security: WPScan, backups, hardening</li></ul></div></div>
 <a class="btn p" href="https://www.linkedin.com/in/sarwarshajib/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn o" href="https://www.fiverr.com/sarwarshajib" target="_blank" rel="noopener">Fiverr ↗</a>
